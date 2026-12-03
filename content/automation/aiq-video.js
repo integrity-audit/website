@@ -1,12 +1,10 @@
-import { list } from "postcss";
-
 export const expenditureAuditsContent2 = {
   content:
-    <><p>
-      <h2>Audit-iQ VIDEO</h2>      
- Watch the video below to see Audit-iQ in action.</p><p>
+    <>
+      <h2>Audit-iQ VIDEO</h2>
+      <p>Watch the video below to see Audit-iQ in action.</p><p>
 
-      <iframe width="560" height="315" src="https://www.youtube.com/embed/azY9HL3YwIo" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/azY9HL3YwIo" title="YouTube video player" frameBorder="0" allowFullScreen></iframe>
 
     
           

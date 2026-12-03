@@ -4,7 +4,7 @@ export const expenditureAuditsContent = {
   content:
     <>
       <h2>Joint Venture Accounting</h2>
-      <p>
+      <div>
       Joint venture accounting requires industry experts. We can provide complete services in all areas of managing joint venture accounting.
       <br></br><br></br>
          <b>SERVICES</b>
@@ -15,10 +15,7 @@ export const expenditureAuditsContent = {
         <li>‣ Preparation of Service Agreements</li>
 
       </ul>
-          
-  
-
-      </p>
+      </div>
     </>,
   image: '/joint-venture-accountant.jpg'
 }

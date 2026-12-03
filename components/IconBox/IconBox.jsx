@@ -1,7 +1,7 @@
 import ConditionalWrapper from '../ConditionalWrapper/ConditionalWrapper'
 
 import Link from 'next/link'
-import Image from 'next/future/image'
+import Image from 'next/image'
 
 const IconBox = ({ container = false, centerContent = false, iconOnLeft = false, bgContainer = 'none', containerId = '', containerClass = '', itemClass = '', imageClass = '', content }) => {
   return (
@@ -15,7 +15,7 @@ const IconBox = ({ container = false, centerContent = false, iconOnLeft = false,
               <div className={`box-icon ${iconOnLeft ? 'icon-on-left' : ''}`}>
                 <ConditionalWrapper
                   condition={item.link}
-                  wrapper={children => <Link href={item.link}><a>{children}</a></Link>}
+                  wrapper={children => <Link href={item.link}>{children}</Link>}
                 >
                   <Image
                     className={`${centerContent ? 'mx-auto' : ''} ${iconOnLeft ? '' : 'mb-[15px] md:mb-[25px]'} ${imageClass}`}

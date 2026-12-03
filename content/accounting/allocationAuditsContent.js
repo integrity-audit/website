@@ -2,7 +2,7 @@ export const allocationAuditsContent = {
   content:
     <>
       <h2>Cost Recovery Projects</h2>
-<p>
+<div>
 We also offer services designed to help your company recover costs. These projects have identified very large amounts in potential recoveries for our clients. 
 
 
@@ -17,7 +17,7 @@ We also offer services designed to help your company recover costs. These projec
 
 
       </ul>
-          </p>
+      </div>
 
     </>,
   image: '/cost-recovery-projects.jpg'

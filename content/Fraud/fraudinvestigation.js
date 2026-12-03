@@ -2,7 +2,7 @@ export const allocationAuditsContent = {
   content:
     <>
       <h2>INVESTIGATION AND PREVENTION</h2>
-<p>We offer the following services for fraud investigation and prevention:</p><p>
+<p>We offer the following services for fraud investigation and prevention:</p>
         
 
          
@@ -16,7 +16,7 @@ export const allocationAuditsContent = {
         <li>‣ Fraud Prevention Programs</li>
 
         
-      </ul></p>
+      </ul>
     </>,
   image: '/fraud2.jpg'
 }

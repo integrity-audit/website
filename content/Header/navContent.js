@@ -26,8 +26,9 @@ export const navContent = [
     customColor: false
   },
   {
-    title: <a className="flex justify-center items-center" target="_blank"><FaPhoneAlt /> (587) 575-1475</a>,
+    title: <><FaPhoneAlt /> (587) 575-1475</>,
     link: 'tel:5875751475',
+    linkClass: 'flex justify-center items-center',
     extLink: true,
     customColor: true
   }

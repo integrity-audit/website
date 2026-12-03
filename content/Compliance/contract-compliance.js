@@ -2,7 +2,7 @@ export const allocationAuditsContent = {
   content:
     <>
       <h2>Contract and Vendor Audits</h2>
-      <p>Where there are contracts, there are potential compliance issues that have significant impacts on your business. Using data analytics tools, Integrity can analyze massive amounts of information very quickly to find the actionable results that often get lost in the numbers. Contract compliance audits and vendor audits can check for:</p><p>
+      <p>Where there are contracts, there are potential compliance issues that have significant impacts on your business. Using data analytics tools, Integrity can analyze massive amounts of information very quickly to find the actionable results that often get lost in the numbers. Contract compliance audits and vendor audits can check for:</p>
         
 
          
@@ -15,7 +15,7 @@ export const allocationAuditsContent = {
         <li>‣ Drug and Alcohol Abuse Policy Compliance</li>
         <li>‣ Valid Insurance Coverage/Worker’s Compensation</li>
         
-      </ul></p>
+      </ul>
     </>,
   image: '/contractcompliance2.jpg'
 }

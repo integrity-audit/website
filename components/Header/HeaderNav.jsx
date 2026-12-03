@@ -32,9 +32,15 @@ const HeaderNav = () => {
               className={`${item.customColor ? 'text-primary' : ''}`}
               onClick={handleToggleClick}
             >
-              <Link href={item.link} passHref={item.extLink}>
-                {item.title}
-              </Link>
+              {item.extLink ? (
+                <a href={item.link} className={item.linkClass} target="_blank" rel="noopener noreferrer">
+                  {item.title}
+                </a>
+              ) : (
+                <Link href={item.link} className={item.linkClass}>
+                  {item.title}
+                </Link>
+              )}
             </li>
           )}
         </ul>

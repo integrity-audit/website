@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-This is a Next.js-based corporate website for Integrity Audit and Accounting, an oil and gas joint venture auditing and accounting services company. The site uses React 17, Tailwind CSS for styling, and SendGrid for email functionality.
+This is a Next.js-based corporate website for Integrity Audit and Accounting, an oil and gas joint venture auditing and accounting services company. The site uses Next.js 16 (Pages Router), React 19, and Tailwind CSS 3 for styling. Next.js 16 requires Node.js 20.9 or newer.
 
 ## Development Commands
 
@@ -32,8 +32,7 @@ This separation allows for easy content updates without touching component logic
 
 ### Key Directories
 
-- `pages/` - Next.js pages and API routes
-  - `pages/api/sendgrid.js` - Email submission endpoint
+- `pages/` - Next.js pages (no API routes; the contact form and SendGrid endpoint were removed)
 - `components/` - Reusable React components (all in `.jsx` format)
 - `content/` - Content objects organized by page (all in `.js` format)
 - `context/` - React Context providers
@@ -110,17 +109,9 @@ Pages typically follow this pattern:
 - Tailwind Forms plugin enabled for form styling
 - Global styles in `styles/globals.css`
 
-## API Routes
-
-**POST /api/sendgrid** - Contact form submission
-- Accepts: `{ name, email, subject, message }`
-- Sends email to `khill@integrity-audit.com` and `audits@integrity-audit.com`
-- Requires `SENDGRID_API_KEY` environment variable
-
 ## Environment Variables
 
 Required environment variables (should be in `.env.local`):
-- `SENDGRID_API_KEY` - SendGrid API key for email functionality
 - `NEXT_PUBLIC_SITE_NAME` - Site name used in page titles (e.g., "Integrity Audit")
 
 ## File Naming Conventions
@@ -130,8 +121,9 @@ Required environment variables (should be in `.env.local`):
 - Content files: camelCase with `.js` extension
 - Component organization: Each component in its own directory with PascalCase naming
 
-## React Version Note
+## Next.js 16 / React 19 Notes
 
-This project uses **React 17.0.2**, which means:
-- No automatic JSX transform (imports of `React` may still be present)
-- Link components from Next.js use the older pattern with `<a>` tags as children
+- `next/link` renders its own `<a>`: pass `className` and other anchor props to `<Link>` directly and never nest an `<a>` inside it. Put `<Link>` inside `<li>`, not around it.
+- Use `next/image` (`next/future/image` no longer exists).
+- Content JSX must be valid HTML nesting: no `<ul>`, `<div>`, headings or other `<p>` inside a `<p>`, and no `<a>` inside `<a>`. React 19 treats invalid nesting as a hydration error and re-renders the whole page on the client.
+- Tailwind only scans `pages/` and `components/` (see `tailwind.config.js`), so utility classes that appear only in `content/` files may not be generated.

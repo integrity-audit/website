@@ -425,10 +425,11 @@ iframe[src*=youtube] {
   }
   .articles-container .articles-index ul li {
     @apply mb-[10px];
+  }
+  .articles-container .articles-index ul li a {
     @apply flex;
     @apply items-center;
     @apply gap-[19px];
-    @apply cursor-pointer;
   }
   .articles-container .articles-index ul li:last-child {
     @apply mb-0;

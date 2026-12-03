@@ -4,7 +4,7 @@ export const expenditureAuditsContent3 = {
   content:
     <>
       <h2>Other Operational Accounting</h2>
-      <p>
+      <div>
 
          <b>SERVICES</b>
       <ul>
@@ -16,10 +16,7 @@ export const expenditureAuditsContent3 = {
         <li>‣ Subledger/Partner Reconciliations and Collections</li>
 
       </ul>
-          
-  
-
-      </p>
+      </div>
     </>,
   image: '/operational-accounting.jpg'
 }

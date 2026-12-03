@@ -11,12 +11,12 @@ const Articles = () => {
           <h2 className='text-white'>Articles</h2>
           <ul>
             {articlesContent.map((item, idx) =>
-              <Link key={idx} href={`#${item.slug}`}>
-                <li>
+              <li key={idx}>
+                <Link href={`#${item.slug}`}>
                   <FaBookOpen size="30" />
                   {item.title}
-                </li>
-              </Link>
+                </Link>
+              </li>
             )}
           </ul>
         </div>

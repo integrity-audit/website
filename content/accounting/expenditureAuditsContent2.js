@@ -4,7 +4,7 @@ export const expenditureAuditsContent2 = {
   content:
     <>
       <h2>Production and Operational Accounting</h2>
-      <p>
+      <div>
             <b>SERVICES</b>
       <ul>
         <li>‣ Production Accounting Services</li>
@@ -14,10 +14,7 @@ export const expenditureAuditsContent2 = {
 
 
       </ul>
-          
-  
-
-      </p>
+      </div>
     </>,
   image: '/production-accountant.jpg'
 }
