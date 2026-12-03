@@ -36,6 +36,7 @@ This separation allows for easy content updates without touching component logic
 - `components/` - Reusable React components (all in `.jsx` format)
 - `content/` - Content objects organized by page (all in `.js` format)
 - `context/` - React Context providers
+- `lib/` - Site-wide constants (site URL, name, service list)
 - `public/` - Static assets (images, SVGs, etc.)
 - `styles/` - Global CSS with Tailwind directives
 
@@ -90,11 +91,20 @@ export const contentName = {
 ### Page Structure Pattern
 
 Pages typically follow this pattern:
-1. Import Next.js `Head` component
+1. Import the `Seo` component (`components/Seo/Seo.jsx`), not `next/head` directly
 2. Import needed presentational components
 3. Import content objects from `content/` directory
-4. Compose components with content in the page component
-5. Set page title with `{process.env.NEXT_PUBLIC_SITE_NAME}` variable
+4. Render `<Seo title="..." path="/page" description="..." />` first. It builds the title as `Title | Site Name` and adds the canonical URL, Open Graph and Twitter tags. Give every page a unique title and a description of at most 160 characters.
+5. Service pages render `<RelatedServices current="/page" />` before `<OurMission />`
+
+### SEO
+
+- `lib/site.js` holds the site URL, the site name and the list of service pages (used by `RelatedServices`). Add new service pages there.
+- Never write `<title>Text | {variable}</title>`: React 19 renders a `<title>` with mixed children as empty. Use one string, as `Seo` does.
+- `public/sitemap.xml` is hand-maintained: add every new page or article to it. `public/robots.txt` points to it.
+- Redirects for renamed or removed pages live in `next.config.js`.
+- Articles live in `content/Articles/articlesContent.js` (each needs a `slug` and `description`) and render at `/resources/[slug]`.
+- The home page's business structured data is in `content/Home/organizationJsonLd.js`. Keep its phone and email in step with the header and footer.
 
 ## Styling
 

@@ -6,5 +6,5 @@ export const givingBackContent = {
       <h2 className="title m-top">Past Partnerships</h2>
       <p>Calgary Board of Education – Panorama Hills School<br />Okotoks Atom B Girls<br />PASC Education Day</p>
     </>,
-  image: '/img-bg-giving-back.jpg'
+  image: '/img-bg-giving-back.webp'
 }

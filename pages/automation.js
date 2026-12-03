@@ -1,4 +1,5 @@
-import Head from "next/head";
+import Seo from '../components/Seo/Seo'
+import RelatedServices from '../components/RelatedServices/RelatedServices'
 import Hero from "../components/Hero/Hero";
 import OneColumn from "../components/OneColumn/OneColumn";
 import TwoColumnsWithImage from "../components/TwoColumnsWithImage/TwoColumnsWithImage";
@@ -13,16 +14,10 @@ import { integrityAdvantageContent } from "../content/automation/integrityAdvant
 const Services = () => {
   return (
     <>
-      <Head>
-        <title>
-        Automation Solutions for Audit and Accounting |{" "}
-          {process.env.NEXT_PUBLIC_SITE_NAME}
-        </title>
-        <meta
-          name="description"
-          content="Oil and gas joint venture auditing and accounting services based in Calgary, Alberta."
-        />
-      </Head>
+      <Seo
+        title="Automation Solutions for Audit and Accounting"
+        path="/automation"
+        description="Proprietary audit and energy accounting automation software, built by experienced joint venture auditors at our sister company, Integrity Technology Solutions." />
 
       <Hero
         customImage
@@ -51,6 +46,8 @@ const Services = () => {
         itemClass="w-full lg:w-[calc(32%-41px)]"
         content={integrityAdvantageContent}
       />
+      <RelatedServices current="/automation" />
+
       <OurMission />
     </>
   );

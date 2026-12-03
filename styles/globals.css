@@ -486,6 +486,23 @@ iframe[src*=youtube] {
     @apply text-center;
     @apply text-secondary;
   }
+  .related-services-container {
+    @apply bg-[#F6F6F6];
+  }
+  .related-services-container ul {
+    @apply mt-[30px];
+    @apply grid;
+    @apply gap-x-[40px];
+    @apply gap-y-[12px];
+    @apply md:grid-cols-2;
+  }
+  .related-services-container ul li a {
+    @apply text-secondary;
+    @apply font-bold;
+  }
+  .related-services-container ul li a:hover {
+    @apply text-primary;
+  }
   footer h3 {
     @apply text-white;
   }

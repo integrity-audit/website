@@ -2,6 +2,7 @@ export const articlesContent = [
   {
     slug: 'cash-calls',
     title: 'Cash Calls',
+    description: 'Cash call protocol under CAPL 1990 and PASC 1996, the common industry practice, and how operators and non-operators can resolve cash call disputes and reconciliations.',
     author: 'Kody Carroll, President, Integrity Audit and Accounting Ltd.',
     content:
       <>
@@ -66,6 +67,7 @@ export const articlesContent = [
   {
     slug: 'pasc-2011-accounting-procedure-opinion-and-commentary',
     title: 'PASC 2011 Accounting Procedure: Opinion and Commentary',
+    description: 'Commentary on the key changes in the 2011 PASC Accounting Procedure for Canadian oil and gas joint ventures, and what they mean for operators and non-operators.',
     author: 'Kody Carroll, President, Integrity Audit and Accounting Ltd.',
     content:
       <>
@@ -92,6 +94,7 @@ export const articlesContent = [
   {
     slug: 'pasc-2011-accounting-procedure-overhead-and-administration',
     title: 'PASC 2011 Accounting Procedure: Overhead and Administration',
+    description: 'How overhead and administration are treated under the 2011 PASC Accounting Procedure, including the new definitions, overhead rates and the removal of the PASC 1996 grid.',
     author: 'Kody Carroll, President, Integrity Audit and Accounting Ltd.',
     content:
       <>
@@ -124,6 +127,7 @@ export const articlesContent = [
   {
     slug: '2017-year-in-review',
     title: '2017 Year in Review',
+    description: 'A look back at 2017 for the Petroleum Accountants Society of Canada (PASC): publications, the annual education day and joint luncheons with PJVA.',
     author: '',
     content:
       <>

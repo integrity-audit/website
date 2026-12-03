@@ -1,4 +1,4 @@
-import Head from "next/head";
+import Seo from '../components/Seo/Seo'
 import Hero from "../components/Hero/Hero";
 import OneColumn from "../components/OneColumn/OneColumn";
 import OurTeam from "../components/OurTeam/OurTeam";
@@ -14,13 +14,10 @@ import { givingBackContent } from "../content/AboutUs/givingBackContent.js";
 const AboutUs = () => {
   return (
     <>
-      <Head>
-        <title>About Integrity | {process.env.NEXT_PUBLIC_SITE_NAME}</title>
-        <meta
-          name="description"
-          content="The Integrity Audit and Accounting team."
-        />
-      </Head>
+      <Seo
+        title="About Us"
+        path="/about-us"
+        description="Meet the Integrity Audit and Accounting team: Calgary joint venture auditors and accountants serving the Canadian oil and gas industry since 2011." />
 
       <Hero content={heroContent} />
 

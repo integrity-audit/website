@@ -1,4 +1,5 @@
-import Head from "next/head";
+import Seo from '../components/Seo/Seo'
+import RelatedServices from '../components/RelatedServices/RelatedServices'
 import Hero from "../components/Hero/Hero";
 import TwoColumnsWithImage from "../components/TwoColumnsWithImage/TwoColumnsWithImage";
 import IconBox from "../components/IconBox/IconBox";
@@ -12,16 +13,10 @@ import { integrityAdvantageContent } from "../content/Training/integrityAdvantag
 const Services = () => {
   return (
     <>
-      <Head>
-        <title>
-          Indian Oil and Gas Canada (IOGC) Trucking Audits |{" "}
-          {process.env.NEXT_PUBLIC_SITE_NAME}
-        </title>
-        <meta
-          name="description"
-          content="Oil and gas joint venture auditing and accounting services based in Calgary, Alberta."
-        />
-      </Head>
+      <Seo
+        title="Indian Oil and Gas Canada (IOGC) Trucking Audits"
+        path="/iogc"
+        description="IOGC trucking audits by experts with the people and technology to handle large data sets, typed and handwritten invoices, volumetric reviews and IOGC scrutiny." />
 
       <Hero
         customImage
@@ -52,6 +47,8 @@ const Services = () => {
         itemClass="w-full lg:w-[calc(32%-41px)]"
         content={integrityAdvantageContent}
       />
+      <RelatedServices current="/iogc" />
+
       <OurMission />
     </>
   );

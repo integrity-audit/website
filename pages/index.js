@@ -1,4 +1,5 @@
-import Head from 'next/head'
+import Seo from '../components/Seo/Seo'
+import { organizationJsonLd } from '../content/Home/organizationJsonLd.js'
 import Hero from '../components/Hero/Hero'
 import IconBox from '../components/IconBox/IconBox'
 import TwoColumnsWithImage from '../components/TwoColumnsWithImage/TwoColumnsWithImage'
@@ -13,10 +14,10 @@ import { expertsHelpContent } from '../content/Home/expertsHelpContent.js'
 const Home = () => {
   return (
     <>
-      <Head>
-        <title>{process.env.NEXT_PUBLIC_SITE_NAME}</title>
-        <meta name="description" content="Oil and gas joint venture auditing and accounting services based in Calgary, Alberta." />
-      </Head>
+      <Seo
+        path="/"
+        description="Calgary oil and gas joint venture audit and accounting experts: JV audits, operational accounting, IOGC trucking audits, fraud investigation and training."
+        jsonLd={organizationJsonLd} />
 
       <Hero
         customImage

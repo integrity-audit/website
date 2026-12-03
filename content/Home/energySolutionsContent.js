@@ -52,7 +52,7 @@ export const energySolutionsContent = {
       icon: icoExpertWitnessReportsMediationDisputeResolution,
       alt: 'Expert Witness Reports, Mediation and Dispute Resolution',
       content: '',
-      link: '/expertwitness'
+      link: '/expert-witness'
     },
     {
       title: <p className="title">Inventories, Contract Compliance, and<br/>Vendor Audits</p>,

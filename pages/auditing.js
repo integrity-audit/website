@@ -1,4 +1,5 @@
-import Head from "next/head";
+import Seo from '../components/Seo/Seo'
+import RelatedServices from '../components/RelatedServices/RelatedServices'
 import Hero from "../components/Hero/Hero";
 import TwoColumnsWithImage from "../components/TwoColumnsWithImage/TwoColumnsWithImage";
 import IconBox from "../components/IconBox/IconBox";
@@ -15,13 +16,10 @@ import { integrityAdvantageContent } from "../content/Training/integrityAdvantag
 const Services = () => {
   return (
     <>
-      <Head>
-        <title>Services | {process.env.NEXT_PUBLIC_SITE_NAME}</title>
-        <meta
-          name="description"
-          content="Oil and gas joint venture auditing and accounting services based in Calgary, Alberta."
-        />
-      </Head>
+      <Seo
+        title="Joint Venture and Partnership Auditing"
+        path="/auditing"
+        description="Expert oil and gas joint venture and partnership audits since 2011. We audit Canadian, American and international joint ventures from Calgary, Alberta." />
 
       <Hero
         customImage
@@ -73,6 +71,8 @@ const Services = () => {
         itemClass="w-full lg:w-[calc(32%-41px)]"
         content={integrityAdvantageContent}
       />
+
+      <RelatedServices current="/auditing" />
 
       <OurMission />
     </>
