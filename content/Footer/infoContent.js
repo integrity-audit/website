@@ -3,7 +3,7 @@ import { FaPhoneAlt, FaEnvelope, FaMapMarkerAlt, FaRegClock } from 'react-icons/
 export const infoContent = [
   {
     icon: <FaPhoneAlt />,
-    content: <p>Kevin Hill, Manager of Audits:<br />(587) 575-1475</p>
+    content: <p>Cody Austin, Vice President:<br />(403) 615-2712</p>
   },
   {
     icon: <FaEnvelope />,

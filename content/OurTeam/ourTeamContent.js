@@ -1,7 +1,6 @@
 import kodyCarroll from '../../public/img-team-kody-carroll.png'
 import codyAustin from '../../public/img-team-cody-austin.png'
 import chrisEverett from '../../public/img-team-chris-everett.png'
-import kevinHill from '../../public/img-team-kevin-hill.png'
 
 export const ourTeamContent = [
   {
@@ -38,19 +37,6 @@ export const ourTeamContent = [
         <p>Chris has had the opportunity to work on a number of complex gas plants in Western Canada as well as heavy oil properties. Other production accounting projects that he has actively been involved in include acting as a project coordinator for PAS system implementation as well as facility processing reviews and heavy oil PVR implementation.</p>
         <p>Chris has also acted in managerial roles in supervising groups responsible for audits, equalizations, payouts and special projects and has significant expertise in resolving fee and production allocation disputes.</p>
         <p>Chris has a Bachelor of Commerce (Accounting) degree from the University of Calgary.</p>
-      </>
-  },
-  {
-    image: kevinHill,
-    fullName: 'Kevin Hill, PhD',
-    role: 'Manager of Audits',
-    description:
-      <>
-        <p>Kevin is a specialist in joint venture and partnership audits. He has managed and worked on audits of all sizes, from audits of junior producers up to billion-dollar major projects. His experience includes auditing capital projects, operations and maintenance, final statements of adjustments (FSOA), vendor compliance, processing fees and fee income, equalizations, thirteenth month adjustments, and production allocations.</p>
-        <p>As the former audit coordinator for a midsize producer, Kevin also has extensive experience with audit coordination, resolving audit exceptions and partner disputes, and identifying missed recoveries. Kevin has also participated in industry events as a speaker/pannelist, including during the Energy Accountants Society of Canada (EASC, formely the Petroleum Accountants Society of Canada (PASC)) 2022 Education Day. That panel was titled, “The Alberta TIER Regulation and Joint Venture Implications of Carbon Accounting.”
-	
-</p>
-        <p>Kevin holds a PhD from Durham University and is the author of various scholarly publications.</p>
       </>
   }
 ]
